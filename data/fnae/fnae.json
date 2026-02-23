@@ -1,0 +1,13 @@
+{
+"companyName": "evan productions",
+"productName": "Five Nights At Epstiens",
+"dataUrl": "https://kdata1.com/5000/2026/fnae/2.115/WebGL.data",
+"wasmCodeUrl": "https://kdata1.com/5000/2026/fnae/2.115/WebGL.wasm",
+"wasmFrameworkUrl": "https://kdata1.com/5000/2026/fnae/2.115/WebGL.framework.js",
+"StreamingAssetsUrl": "StreamingAssets",
+"TOTAL_MEMORY": 268435456,
+"graphicsAPI": ["WebGL 2.0", "WebGL 1.0"],
+"webglContextAttributes": {"preserveDrawingBuffer": false},
+"splashScreenStyle": "Dark",
+"backgroundColor": "#231F20"
+}
